@@ -10,8 +10,8 @@ Site statique (HTML + CSS + un peu de JS), sans build, prêt pour **GitHub Pages
 | Fichier | Rôle |
 |---|---|
 | `index.html` | Contenu de la page (une seule page, sections ancrées) |
-| `styles.css` | Palette jaune / vert, typographies Fraunces + Inter, responsive |
-| `script.js` | Menu mobile, fond de navigation au défilement, apparitions douces |
+| `styles.css` | Palette lichen / sapin / mousse / pollen, typographies Young Serif + Atkinson Hyperlegible, responsive |
+| `script.js` | Menu mobile |
 | `.nojekyll` | Sert les fichiers tels quels sur GitHub Pages |
 
 ## Publier sur GitHub Pages
@@ -29,3 +29,10 @@ Pour utiliser le domaine `reconnexion.coop`, ajouter un fichier `CNAME` contenan
 ## Photos
 
 Images [Unsplash](https://unsplash.com) (licence Unsplash), chargées depuis leur CDN, avec crédit des photographes en pied de page.
+
+## Principes de design
+
+- **Un seul geste fort** : le réseau de l'accueil (trois photos reliées par des fils qui se dessinent au chargement). C'est la seule animation du site.
+- **Typographie** : Young Serif pour les titres, Atkinson Hyperlegible (conçue pour la lisibilité) pour le texte.
+- **Structure porteuse de sens** : numérotation réservée à la méthode (vraie séquence), pastilles en anneau reprenant le logo pour les modules.
+- Accessibilité : focus visible, `prefers-reduced-motion` respecté, contrastes AA, responsive jusqu'à 320px.
