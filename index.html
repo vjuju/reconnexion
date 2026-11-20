@@ -7,7 +7,7 @@
   <meta name="description" content="Reconnexion crée des sites web participatifs pour les associations, les tiers-lieux et les collectivités, reliés au réseau social universel.">
   <meta property="og:title" content="Reconnexion — Le numérique au service de vos liens">
   <meta property="og:description" content="Des sites participatifs pour les associations, les tiers-lieux et les collectivités.">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1533303644560-2bc14c02ee29?auto=format&fit=crop&w=1200&h=630&q=80">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1794332492955-dca30c34475a?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80">
   <meta name="theme-color" content="#14382A">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><circle cx='14' cy='20' r='9' fill='none' stroke='%23F4D03F' stroke-width='4'/><circle cx='26' cy='20' r='9' fill='none' stroke='%23557F33' stroke-width='4'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,31 +20,85 @@
 
   <header class="top">
     <div class="wrap top__inner">
-      <a class="logo" href="#contenu">
-        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="14" cy="20" r="9"/><circle cx="26" cy="20" r="9"/></svg>
-        Reconnexion
-      </a>
+      <a class="top__logo" href="index.html"><img src="images/logo-reconnexion-blanc.png" alt="Reconnexion, accueil" width="640" height="76"></a>
       <button class="top__toggle" aria-expanded="false" aria-controls="menu">Menu</button>
       <nav id="menu" class="top__menu" aria-label="Navigation principale">
-        <a href="#pour-qui">Pour qui</a>
-        <a href="#modules">Modules</a>
-        <a href="#reseau">Le réseau</a>
-        <a href="#methode">Méthode</a>
-        <a class="btn btn--small" href="#contact">Parlons-en</a>
+        <a href="index.html#services">Nos services</a>
+        <a href="reseau.html">Le réseau social universel</a>
+        <a href="cooperative.html">La coopérative</a>
+        <a href="https://forum.reconnexion.coop">Forum</a>
+        <a class="btn" href="#contact">Parlons-en</a>
       </nav>
     </div>
   </header>
 
   <main id="contenu">
 
-    <section class="hero wrap">
-      <div class="hero__text">
+    <section class="banner banner--home">
+      <img class="banner__bg" src="https://images.unsplash.com/photo-1794332492955-dca30c34475a?auto=format&amp;fit=crop&amp;w=2400&amp;q=75" alt="" fetchpriority="high">
+      <div class="wrap banner__content">
         <h1>Le numérique au service de vos liens</h1>
-        <p class="hero__lead">Reconnexion crée des sites web participatifs pour les associations, les tiers-lieux et les collectivités. Des sites où vos membres, vos usagers et vos habitants ne se contentent pas de lire&nbsp;: ils proposent, s'inscrivent, s'entraident et font vivre le lieu avec vous.</p>
-        <p>Et parce que chaque site est relié au réseau social universel, votre communauté ne reste jamais isolée.</p>
-        <a class="btn" href="#contact">Parlons de votre projet</a>
+        <p class="lede">Reconnexion crée des sites web participatifs pour les associations, les tiers-lieux et les collectivités.</p>
+        <p>Des sites où vos membres, vos usagers et vos habitants ne se contentent pas de lire&nbsp;: ils proposent, s'inscrivent, s'entraident et font vivre le lieu avec vous.</p>
+        <div class="actions">
+          <a class="btn" href="#contact">Parlons de votre projet</a>
+          <a class="link" href="#services">Voir nos services</a>
+        </div>
       </div>
+    </section>
 
+    <section class="section wrap" aria-labelledby="why-title">
+      <h2 id="why-title" class="why__title"><span>Un site vitrine présente.</span> Un site participatif rassemble.</h2>
+      <dl class="trio">
+        <div><dt>Moins de charge pour votre équipe</dt><dd>Les membres publient eux-mêmes leurs événements, leurs propositions et leurs disponibilités.</dd></div>
+        <div><dt>Une communauté plus vivante</dt><dd>Chacun trouve sa place, voit ce qui se passe et peut y prendre part.</dd></div>
+        <div><dt>Des liens qui sortent de l'écran</dt><dd>Le site sert à se retrouver en vrai, pas à rester en ligne.</dd></div>
+      </dl>
+    </section>
+
+    <section class="section section--flush-top wrap who" id="pour-qui" aria-labelledby="who-title">
+      <h2 id="who-title">Pour qui&nbsp;?</h2>
+      <article class="who__row">
+        <img src="https://images.unsplash.com/photo-1735949992167-6f0fb70f0973?auto=format&amp;fit=crop&amp;w=640&amp;h=440&amp;q=80" alt="Des personnes réunies dans un jardin partagé" loading="lazy">
+        <h3>Associations</h3>
+        <p>Gérez les adhésions, coordonnez les bénévoles, partagez les actualités et donnez la parole à vos membres, au même endroit.</p>
+      </article>
+      <article class="who__row">
+        <img src="https://images.unsplash.com/photo-1788538812851-9aacd4189fa8?auto=format&amp;fit=crop&amp;w=640&amp;h=440&amp;q=80" alt="Deux personnes entretiennent des bacs de potager collectif" loading="lazy">
+        <h3>Tiers-lieux</h3>
+        <p>Publiez votre agenda, ouvrez la réservation de vos espaces et de vos événements, et rendez visible tout ce que votre communauté fait vivre.</p>
+      </article>
+      <article class="who__row">
+        <img src="https://images.unsplash.com/photo-1635571490193-d94ff810625a?auto=format&amp;fit=crop&amp;w=640&amp;h=440&amp;q=80" alt="Un banc au milieu d'une prairie verdoyante" loading="lazy">
+        <h3>Collectivités</h3>
+        <p>Informez vos habitants, recueillez leurs idées, organisez des consultations et soutenez l'entraide de proximité sur votre territoire.</p>
+      </article>
+    </section>
+
+    <section class="section dark" id="modules" aria-labelledby="mod-title">
+      <div class="wrap">
+        <div class="head">
+          <h2 id="mod-title">Ce que votre site peut faire</h2>
+          <p>Vous choisissez les modules dont vous avez besoin, et vous en ajoutez quand vous voulez.</p>
+        </div>
+        <ul class="rings">
+          <li><h3>Agenda partagé</h3><p>Les événements du lieu ou de l'association, proposés par l'équipe et par les membres.</p></li>
+          <li><h3>Réservations</h3><p>Salles, ateliers, matériel, places aux événements.</p></li>
+          <li><h3>Annuaire des membres</h3><p>Qui fait quoi, qui sait faire quoi.</p></li>
+          <li><h3>Entraide</h3><p>Demandes et offres de coups de main entre voisins ou membres.</p></li>
+          <li><h3>Consultations et propositions</h3><p>Recueillir des idées, voter, décider ensemble.</p></li>
+          <li><h3>Actualités</h3><p>Informer simplement, sans dépendre des réseaux sociaux.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section wrap teaser" aria-labelledby="net-title">
+      <div>
+        <h2 id="net-title">Votre site n'est pas une île</h2>
+        <p class="lede">Chaque site est relié au réseau social universel&nbsp;: un réseau ouvert, qui n'appartient à aucune application, mais sur lequel toutes peuvent se brancher.</p>
+        <p class="muted">Vos membres s'y connectent sans créer de compte de plus, échangent avec d'autres structures et gardent la main sur leurs données.</p>
+        <div class="actions"><a class="btn btn--dark" href="reseau.html">Comprendre le réseau</a></div>
+      </div>
       <div class="web" aria-hidden="true">
         <svg class="web__threads" viewBox="0 0 100 100">
           <path pathLength="1" d="M34 30 C 52 34, 60 44, 74 58"/>
@@ -59,115 +113,72 @@
           <circle class="dot" cx="7" cy="50" r="2"/>
           <circle class="dot" cx="62" cy="93" r="2"/>
         </svg>
-        <img class="node node--a" src="https://images.unsplash.com/photo-1533303644560-2bc14c02ee29?auto=format&fit=crop&w=700&h=700&q=80" alt="">
-        <img class="node node--b" src="https://images.unsplash.com/photo-1777150895644-2ca253ee1c93?auto=format&fit=crop&w=520&h=520&q=80" alt="">
-        <img class="node node--c" src="https://images.unsplash.com/photo-1695049761557-cb56d348c297?auto=format&fit=crop&w=400&h=400&q=80" alt="">
+        <img class="node node--a" src="https://images.unsplash.com/photo-1533303644560-2bc14c02ee29?auto=format&amp;fit=crop&amp;w=700&amp;h=700&amp;q=80" alt="" loading="lazy">
+        <img class="node node--b" src="https://images.unsplash.com/photo-1777150895644-2ca253ee1c93?auto=format&amp;fit=crop&amp;w=520&amp;h=520&amp;q=80" alt="" loading="lazy">
+        <img class="node node--c" src="https://images.unsplash.com/photo-1695049761557-cb56d348c297?auto=format&amp;fit=crop&amp;w=400&amp;h=400&amp;q=80" alt="" loading="lazy">
       </div>
     </section>
 
-    <section class="why wrap" aria-labelledby="why-title">
-      <h2 id="why-title" class="why__title"><span>Un site vitrine présente.</span> Un site participatif rassemble.</h2>
-      <dl class="why__list">
-        <div><dt>Moins de charge pour votre équipe</dt><dd>Les membres publient eux-mêmes leurs événements, leurs propositions et leurs disponibilités.</dd></div>
-        <div><dt>Une communauté plus vivante</dt><dd>Chacun trouve sa place, voit ce qui se passe et peut y prendre part.</dd></div>
-        <div><dt>Des liens qui sortent de l'écran</dt><dd>Le site sert à se retrouver en vrai, pas à rester en ligne.</dd></div>
-      </dl>
-    </section>
-
-    <section class="who wrap" id="pour-qui" aria-labelledby="who-title">
-      <h2 id="who-title">Pour qui&nbsp;?</h2>
-      <article class="who__row">
-        <img src="https://images.unsplash.com/photo-1735949992167-6f0fb70f0973?auto=format&fit=crop&w=640&h=440&q=80" alt="Des personnes réunies dans un jardin partagé" loading="lazy">
-        <h3>Associations</h3>
-        <p>Gérez les adhésions, coordonnez les bénévoles, partagez les actualités et donnez la parole à vos membres, au même endroit.</p>
-      </article>
-      <article class="who__row">
-        <img src="https://images.unsplash.com/photo-1788538812851-9aacd4189fa8?auto=format&fit=crop&w=640&h=440&q=80" alt="Deux personnes entretiennent des bacs de potager collectif" loading="lazy">
-        <h3>Tiers-lieux</h3>
-        <p>Publiez votre agenda, ouvrez la réservation de vos espaces et de vos événements, et rendez visible tout ce que votre communauté fait vivre.</p>
-      </article>
-      <article class="who__row">
-        <img src="https://images.unsplash.com/photo-1635571490193-d94ff810625a?auto=format&fit=crop&w=640&h=440&q=80" alt="Un banc au milieu d'une prairie verdoyante" loading="lazy">
-        <h3>Collectivités</h3>
-        <p>Informez vos habitants, recueillez leurs idées, organisez des consultations et soutenez l'entraide de proximité sur votre territoire.</p>
-      </article>
-    </section>
-
-    <section class="modules" id="modules" aria-labelledby="mod-title">
-      <div class="wrap">
-        <div class="modules__head">
-          <h2 id="mod-title">Ce que votre site peut faire</h2>
-          <p>Vous choisissez les modules dont vous avez besoin, et vous en ajoutez quand vous voulez.</p>
-        </div>
-        <ul class="modules__list">
-          <li><h3>Agenda partagé</h3><p>Les événements du lieu ou de l'association, proposés par l'équipe et par les membres.</p></li>
-          <li><h3>Réservations</h3><p>Salles, ateliers, matériel, places aux événements.</p></li>
-          <li><h3>Annuaire des membres</h3><p>Qui fait quoi, qui sait faire quoi.</p></li>
-          <li><h3>Entraide</h3><p>Demandes et offres de coups de main entre voisins ou membres.</p></li>
-          <li><h3>Consultations et propositions</h3><p>Recueillir des idées, voter, décider ensemble.</p></li>
-          <li><h3>Actualités</h3><p>Informer simplement, sans dépendre des réseaux sociaux.</p></li>
-        </ul>
+    <section class="section section--flush-top wrap" id="services" aria-labelledby="services-title">
+      <div class="head">
+        <h2 id="services-title">Nos services</h2>
+        <p class="muted">Un site à créer, une application à porter sur le réseau ou un outil existant à faire évoluer&nbsp;: nous vous accompagnons de la conception jusqu'au déploiement sur les territoires.</p>
       </div>
+      <ul class="services">
+        <li><h3>Réalisation</h3><p>Nos designers et développeurs conçoivent les maquettes avec vous, puis réalisent votre site ou votre application.</p></li>
+        <li><h3>Migration</h3><p>Nous portons votre application existante sur le réseau social universel, données comprises.</p></li>
+        <li><h3>Hébergement et maintenance</h3><p>Nous mettons votre outil en ligne sur nos serveurs et veillons à ce qu'il reste opérationnel.</p></li>
+        <li><h3>Formation</h3><p>Nous formons vos référents, et accompagnons vos développeurs s'ils construisent eux-mêmes sur le réseau.</p></li>
+        <li><h3>Support</h3><p>Par e-mail ou par téléphone, pour votre équipe comme pour vos utilisateurs.</p></li>
+        <li><h3>Mise en synergie</h3><p>Nous vous relions à des acteurs aux besoins proches pour partager un cahier des charges et les coûts.</p></li>
+        <li><h3>Déploiement sur les territoires</h3><p>Nos ambassadeurs font tester votre outil dans des réseaux existants, pour des retours rapides.</p></li>
+        <li><h3>Communication</h3><p>Avec des graphistes, nous construisons votre identité et vous aidons à la faire connaître.</p></li>
+      </ul>
     </section>
 
-    <section class="network wrap" id="reseau" aria-labelledby="net-title">
-      <div class="network__intro">
-        <h2 id="net-title">Un site branché sur le réseau social universel</h2>
-        <p>Votre site n'est pas une île. Il repose sur le réseau social universel&nbsp;: un réseau ouvert, qui n'appartient à aucune application, mais sur lequel toutes les applications peuvent se brancher.</p>
-        <p>Chaque personne y range ses données dans son propre «&nbsp;porte-données&nbsp;», qu'elle emporte d'une application à l'autre.</p>
+    <section class="section section--flush-top wrap offer" aria-labelledby="offer-title">
+      <div class="offer__price">
+        <p>Forfait de base</p>
+        <strong>9&nbsp;000&nbsp;€&nbsp;HT</strong>
+        <p>À partir de. Votre outil conçu, réalisé et déployé sur les territoires.</p>
+        <div class="actions"><a class="btn btn--dark" href="https://cal.reconnexion.coop/u/sebastien-rosset/appel-de-60-min">Planifier un échange gratuit</a></div>
       </div>
-      <img class="network__img" src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=900&h=1200&q=80" alt="La lumière du soleil traverse le feuillage d'un grand arbre aux racines apparentes" loading="lazy">
-
-      <div class="network__gains">
-        <h3>Ce que ça change pour vous</h3>
-        <dl>
-          <div><dt>Pas de compte de plus à créer</dt><dd>Vos membres se connectent avec leur identité sur le réseau. S'ils l'utilisent déjà ailleurs, ils arrivent chez vous en un clic, sans tout ressaisir.</dd></div>
-          <div><dt>Une communauté qui dépasse votre site</dt><dd>Vos membres échangent avec ceux d'autres associations, tiers-lieux ou communes, quelle que soit l'application qu'ils utilisent. Vos événements et vos annonces circulent naturellement sur le réseau.</dd></div>
-          <div><dt>Un public qui grandit avec le réseau</dt><dd>Chaque nouvelle structure qui rejoint le réseau apporte de nouvelles personnes susceptibles de vous découvrir. Plus il y a de monde, plus tout le monde y gagne.</dd></div>
-          <div><dt>Des données qui vous appartiennent vraiment</dt><dd>Elles ne sont ni revendues, ni exploitées à des fins publicitaires, et elles sont chiffrées. Chacun garde la maîtrise de ce qu'il partage.</dd></div>
-          <div><dt>Aucune dépendance</dt><dd>Le réseau repose sur des standards ouverts et reconnus internationalement. Si un jour vous changez d'outil, vos données et vos membres vous suivent.</dd></div>
-          <div><dt>Un site qui s'enrichit dans le temps</dt><dd>Les nouvelles applications construites sur le réseau peuvent venir compléter votre site, sans repartir de zéro.</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="freedoms" aria-labelledby="free-title">
-      <div class="wrap">
-        <h2 id="free-title">Trois libertés pour chacun de vos membres</h2>
-        <ul>
-          <li>Je garde le contrôle de mes données.</li>
-          <li>Je communique avec qui je veux, quelles que soient les applications de mes contacts.</li>
-          <li>Je change d'application quand je veux, en partant avec toutes mes données.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="method wrap" id="methode" aria-labelledby="method-title">
-      <h2 id="method-title">Comment on travaille ensemble</h2>
-      <ol class="method__steps">
-        <li><h3>On vous écoute</h3><p>Vos besoins, vos usages, votre communauté.</p></li>
-        <li><h3>On construit votre site</h3><p>Avec les modules adaptés, à vos couleurs.</p></li>
-        <li><h3>On vous forme</h3><p>Vous et vos référents, pour que le site vous appartienne vraiment.</p></li>
-        <li><h3>On reste à vos côtés</h3><p>Maintenance, évolutions, nouveaux modules.</p></li>
-      </ol>
-    </section>
-
-    <section class="values wrap" aria-labelledby="values-title">
-      <img src="https://images.unsplash.com/photo-1495399769161-85d6521c0d1f?auto=format&fit=crop&w=1000&h=760&q=80" alt="Des boutons d'or dans la lumière" loading="lazy">
       <div>
-        <h2 id="values-title">Nos valeurs</h2>
-        <p class="values__quote">Nous croyons que le numérique doit servir le réel, et non l'inverse.</p>
-        <p>Tout ce que nous construisons vise à renforcer les liens&nbsp;: à soi, aux autres et à la nature. Nous travaillons avec les acteurs des territoires, pour eux et avec eux.</p>
+        <h2 id="offer-title">Comment on travaille ensemble</h2>
+        <ol class="steps">
+          <li><h3>Une réunion d'évaluation, gratuite et sans engagement</h3></li>
+          <li><h3>Jusqu'à trois itérations de maquettes, avec vous</h3></li>
+          <li><h3>La réalisation par un développeur, assisté par l'IA</h3></li>
+          <li><h3>La mise en ligne sur votre nom de domaine</h3></li>
+          <li><h3>La promotion de votre outil sur Reconnexion</h3></li>
+          <li><h3>Le déploiement sur 3 territoires via nos ambassadeurs</h3></li>
+        </ol>
       </div>
     </section>
 
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <div class="wrap contact__inner">
+    <section class="section section--flush-top wrap faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions fréquentes</h2>
+      <details>
+        <summary>À quoi sert la réunion d'évaluation&nbsp;?</summary>
+        <div><p>Elle permet d'évaluer la faisabilité technique de votre projet et d'estimer s'il entre dans le forfait de base ou s'il demande un budget plus important.</p><p>Nous cherchons ensuite des synergies avec d'autres acteurs de notre réseau&nbsp;: des partenariats qui réduisent votre coût, élargissent les besoins pris en compte et multiplient vos canaux de communication.</p></div>
+      </details>
+      <details>
+        <summary>Comment utilisez-vous l'IA&nbsp;?</summary>
+        <div><p>Les outils d'IA permettent de réaliser en quelques jours ce qui prenait plusieurs mois. Le temps gagné va à la conception et aux allers-retours avec vous, et réduit fortement les coûts.</p><p>Notre <a href="https://reconnexion.coop/politique-ia">politique IA</a> détaille où nous l'utilisons et où nous refusons de l'utiliser.</p></div>
+      </details>
+      <details>
+        <summary>Qu'est-ce que le passage à NextGraph&nbsp;?</summary>
+        <div><p>Au printemps 2027, tout le réseau social universel (utilisateurs, données et applications) passera sur le logiciel NextGraph, qui chiffre toutes les données. Cette mise à jour sera faite gratuitement pour nos clients.</p></div>
+      </details>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
         <h2 id="contact-title">Envie d'en parler&nbsp;?</h2>
         <p>Racontez-nous votre projet. Un premier échange suffit pour voir ce que Reconnexion peut apporter à votre structure.</p>
-        <div class="contact__actions">
-          <a class="btn btn--dark" href="https://reconnexion.coop/contact">Prendre contact</a>
-          <a class="link" href="https://forum.reconnexion.coop">Ou posez votre question sur le forum</a>
+        <div class="actions">
+          <a class="btn btn--dark" href="https://cal.reconnexion.coop/u/sebastien-rosset/appel-de-60-min">Prendre rendez-vous</a>
+          <a class="link" href="https://reconnexion.coop/contact">Nous écrire</a>
         </div>
       </div>
     </section>
@@ -176,11 +187,8 @@
   <footer class="foot">
     <div class="wrap foot__grid">
       <div>
-        <p class="logo logo--foot">
-          <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="14" cy="20" r="9"/><circle cx="26" cy="20" r="9"/></svg>
-          Reconnexion
-        </p>
-        <p>Des liens à soi, aux autres et à la nature.</p>
+        <img class="foot__logo" src="images/logo-reconnexion-blanc.png" alt="Reconnexion" width="640" height="76" loading="lazy">
+        <p>Une coopérative qui fait émerger un réseau social universel, au service de la rencontre, de l'entraide et de la coopération.</p>
       </div>
       <nav aria-label="Nous suivre">
         <h2>Nous suivre</h2>
@@ -195,7 +203,8 @@
       <nav aria-label="Informations">
         <h2>Informations</h2>
         <ul>
-          <li><a href="https://reconnexion.coop/contact">Contact</a></li>
+          <li><a href="reseau.html">Le réseau social universel</a></li>
+          <li><a href="cooperative.html">La coopérative</a></li>
           <li><a href="https://reconnexion.coop/mentions-legales">Mentions légales</a></li>
           <li><a href="https://reconnexion.coop/politique-ia">Politique IA</a></li>
         </ul>
@@ -203,15 +212,14 @@
     </div>
     <div class="wrap foot__small">
       <p>© 2025-2026 Reconnexion</p>
-      <p>Photos sur <a href="https://unsplash.com/?utm_source=reconnexion&amp;utm_medium=referral">Unsplash</a> par
-        <a href="https://unsplash.com/@ruqqqes?utm_source=reconnexion&amp;utm_medium=referral">N Kamalov</a>,
-        <a href="https://unsplash.com/@ojijohammilton?utm_source=reconnexion&amp;utm_medium=referral">Hammilton Ojijo</a>,
-        <a href="https://unsplash.com/@artawkrn?utm_source=reconnexion&amp;utm_medium=referral">artawkrn</a>,
+      <p>Photos sur <a href="https://unsplash.com/?utm_source=reconnexion&amp;utm_medium=referral">Unsplash</a> :
+        <a href="https://unsplash.com/photos/V3d9dXC3VLo?utm_source=reconnexion&amp;utm_medium=referral">canopée d'automne</a>,
         <a href="https://unsplash.com/@leoperkins?utm_source=reconnexion&amp;utm_medium=referral">Leo Perkins</a>,
         <a href="https://unsplash.com/@zoshuacolah?utm_source=reconnexion&amp;utm_medium=referral">Zoshua Colah</a>,
         <a href="https://unsplash.com/@xianyuhao?utm_source=reconnexion&amp;utm_medium=referral">Xianyu hao</a>,
-        <a href="https://unsplash.com/@jeremybishop?utm_source=reconnexion&amp;utm_medium=referral">Jeremy Bishop</a> et
-        <a href="https://unsplash.com/@jplenio?utm_source=reconnexion&amp;utm_medium=referral">Johannes Plenio</a>.
+        <a href="https://unsplash.com/@ruqqqes?utm_source=reconnexion&amp;utm_medium=referral">N Kamalov</a>,
+        <a href="https://unsplash.com/@ojijohammilton?utm_source=reconnexion&amp;utm_medium=referral">Hammilton Ojijo</a> et
+        <a href="https://unsplash.com/@artawkrn?utm_source=reconnexion&amp;utm_medium=referral">artawkrn</a>.
       </p>
     </div>
   </footer>
