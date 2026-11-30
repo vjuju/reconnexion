@@ -338,6 +338,7 @@ h1 { font-weight: 800; }
   --g-pousse: linear-gradient(135deg, #EAF66A, #8FC81B);
   --g-lagon: linear-gradient(135deg, #8CEBD8, #139E8B);
   --g-nuit: linear-gradient(135deg, #16927F, #0B4A40);
+  --hachures: repeating-linear-gradient(45deg, rgba(11, 74, 64, .55) 0 1.6px, transparent 1.6px 7px);
   --points: radial-gradient(circle, rgba(11, 74, 64, .5) 1.3px, transparent 1.6px) 0 0 / 9px 9px;
 }
 
@@ -381,7 +382,7 @@ h1 { font-weight: 800; }
 .steps li:nth-child(3n)::before { background: var(--g-pousse); }
 .steps li:not(:last-child)::after { border-left: 2px dashed var(--sapin); }
 .offer__price { background: var(--g-soleil); border: 2px solid var(--sapin); border-radius: 6px; position: sticky; overflow: hidden; }
-.offer__price::after { content: ""; position: absolute; right: -40px; bottom: -40px; width: 160px; height: 160px; border-radius: 50%; background: var(--points), #FFF6C4; border: 2px solid var(--sapin); opacity: .6; }
+.offer__price::after { content: ""; position: absolute; right: -40px; bottom: -40px; width: 160px; height: 160px; border-radius: 50%; background: var(--hachures); border: 2px solid var(--sapin); opacity: .5; }
 .offer__price > * { position: relative; z-index: 1; }
 
 /* Bannières dessinées des sous-pages */
@@ -405,7 +406,7 @@ h1 { font-weight: 800; }
 .foot { background: linear-gradient(160deg, #0E5A4E, #08382F); }
 
 /* Coopérative : barres hachurées, portraits cerclés en dégradé */
-.college__bar { background: var(--points), rgba(46, 196, 174, .12); border: 1.5px solid var(--sapin); height: 18px; }
+.college__bar { background: var(--hachures), rgba(46, 196, 174, .12); border: 1.5px solid var(--sapin); height: 18px; }
 .college__bar span { background: var(--g-lagon); border-right: 1.5px solid var(--sapin); }
 .college:nth-child(2) .college__bar span, .college:nth-child(3) .college__bar span { background: var(--g-pousse); }
 .college:nth-child(4) .college__bar span, .college:nth-child(5) .college__bar span { background: var(--g-soleil); }
