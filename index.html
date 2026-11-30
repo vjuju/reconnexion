@@ -71,13 +71,6 @@
       </div>
 
       <div class="carousel" role="region" aria-roledescription="carrousel" aria-label="Les modules sociaux">
-        <div class="wrap carousel__bar">
-          <p class="carousel__status" aria-live="polite">8 modules</p>
-          <div class="carousel__buttons">
-            <button class="carousel__btn" data-dir="-1" aria-label="Module précédent" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button>
-            <button class="carousel__btn" data-dir="1" aria-label="Module suivant"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
-          </div>
-        </div>
 
         <ul class="carousel__track" tabindex="0" aria-label="Modules, faites défiler horizontalement">
           <li class="mcard mcard--menthe" aria-roledescription="diapositive" aria-label="1 sur 8 : Agenda partagé">
@@ -253,7 +246,7 @@
           <path pathLength="1" class="pollen" d="M30 78 C 16 72, 8 62, 7 50"/>
           <path pathLength="1" class="pollen" d="M7 50 C 10 38, 18 32, 34 30"/>
           <path pathLength="1" class="pollen" d="M74 58 C 76 74, 70 86, 62 93"/>
-          <g class="web__nodes" stroke="#0B4A40" stroke-width=".8" stroke-linejoin="round"><g class="node node--a"><circle cx="34" cy="30" r="24" fill="url(#g-lagon)"/><path d="M18 40c8-14 22-18 34-10-2 12-14 20-26 20-4 0-6-4-8-10z" fill="#FBFDF3"/><path d="M18 40c8-14 22-18 34-10-2 12-14 20-26 20-4 0-6-4-8-10z" fill="url(#hachures-fin)"/><circle cx="42" cy="20" r="6" fill="url(#g-soleil)"/></g><g class="node node--b"><circle cx="74" cy="58" r="18" fill="url(#g-soleil)"/><circle cx="74" cy="58" r="18" fill="url(#points-fin)" mask="url(#fondu)" stroke="none"/><path d="M64 66c4-10 12-14 22-10" fill="none"/></g><g class="node node--c"><circle cx="30" cy="78" r="14" fill="url(#g-pousse)"/><path d="M30 64a14 14 0 0 1 0 28z" fill="url(#rayures-fin)"/></g></g>
+          <g class="web__nodes"><clipPath id="clip-a"><circle cx="34" cy="30" r="24"/></clipPath><clipPath id="clip-b"><circle cx="74" cy="58" r="18"/></clipPath><clipPath id="clip-c"><circle cx="30" cy="78" r="14"/></clipPath><g class="node node--a"><circle cx="34" cy="30" r="26.4" fill="#F6F9EA"/><image href="https://images.unsplash.com/photo-1533303644560-2bc14c02ee29?auto=format&amp;fit=crop&amp;w=600&amp;h=600&amp;q=80" x="10" y="6" width="48" height="48" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-a)"/><circle cx="34" cy="30" r="24" fill="none" stroke="#0B4A40" stroke-width=".8"/></g><g class="node node--b"><circle cx="74" cy="58" r="20.4" fill="#F6F9EA"/><image href="https://images.unsplash.com/photo-1777150895644-2ca253ee1c93?auto=format&amp;fit=crop&amp;w=460&amp;h=460&amp;q=80" x="56" y="40" width="36" height="36" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-b)"/><circle cx="74" cy="58" r="18" fill="none" stroke="#0B4A40" stroke-width=".8"/></g><g class="node node--c"><circle cx="30" cy="78" r="16.4" fill="#F6F9EA"/><image href="https://images.unsplash.com/photo-1695049761557-cb56d348c297?auto=format&amp;fit=crop&amp;w=360&amp;h=360&amp;q=80" x="16" y="64" width="28" height="28" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-c)"/><circle cx="30" cy="78" r="14" fill="none" stroke="#0B4A40" stroke-width=".8"/></g></g>
           <circle class="dot" cx="86" cy="15" r="2.4"/>
           <circle class="dot" cx="7" cy="50" r="2"/>
           <circle class="dot" cx="62" cy="93" r="2"/>
@@ -278,13 +271,7 @@
       </ul>
     </section>
 
-    <section class="section section--flush-top wrap offer" aria-labelledby="offer-title">
-      <div class="offer__price">
-        <p>Forfait de base</p>
-        <strong>9&nbsp;000&nbsp;€&nbsp;HT</strong>
-        <p>À partir de. Votre outil conçu, réalisé et déployé sur les territoires.</p>
-        <div class="actions"><a class="btn btn--dark" href="https://cal.reconnexion.coop/u/sebastien-rosset/appel-de-60-min">Planifier un échange gratuit</a></div>
-      </div>
+    <section class="section section--flush-top wrap method" aria-labelledby="offer-title">
       <div>
         <h2 id="offer-title">Comment on travaille ensemble</h2>
         <ol class="steps">
@@ -302,7 +289,7 @@
       <h2 id="faq-title">Questions fréquentes</h2>
       <details>
         <summary>À quoi sert la réunion d'évaluation&nbsp;?</summary>
-        <div><p>Elle permet d'évaluer la faisabilité technique de votre projet et d'estimer s'il entre dans le forfait de base ou s'il demande un budget plus important.</p><p>Nous cherchons ensuite des synergies avec d'autres acteurs de notre réseau&nbsp;: des partenariats qui réduisent votre coût, élargissent les besoins pris en compte et multiplient vos canaux de communication.</p></div>
+        <div><p>Elle permet d'évaluer la faisabilité technique de votre projet et d'estimer le budget nécessaire.</p><p>Nous cherchons ensuite des synergies avec d'autres acteurs de notre réseau&nbsp;: des partenariats qui réduisent votre coût, élargissent les besoins pris en compte et multiplient vos canaux de communication.</p></div>
       </details>
       <details>
         <summary>Comment utilisez-vous l'IA&nbsp;?</summary>
