@@ -29,3 +29,31 @@ if (web) {
     web.classList.add('is-drawn');
   }
 }
+
+// Carrousel des modules : défilement natif (doigt, molette, clavier) + boutons
+const track = document.querySelector('.carousel__track');
+if (track) {
+  const cards = [...track.children];
+  const [prev, next] = document.querySelectorAll('.carousel__btn');
+  const status = document.querySelector('.carousel__status');
+  const smooth = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+  const step = () => cards[0].getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 24);
+
+  const update = () => {
+    const max = track.scrollWidth - track.clientWidth - 2;
+    prev.disabled = track.scrollLeft <= 2;
+    next.disabled = track.scrollLeft >= max;
+    const first = Math.min(cards.length, Math.round(track.scrollLeft / step()) + 1);
+    const visible = Math.max(1, Math.floor((track.clientWidth + 24) / step()));
+    const last = Math.min(cards.length, first + visible - 1);
+    status.textContent = first === last ? `Module ${first} sur ${cards.length}` : `Modules ${first} à ${last} sur ${cards.length}`;
+  };
+
+  [prev, next].forEach((btn) => btn.addEventListener('click', () => {
+    track.scrollBy({ left: Number(btn.dataset.dir) * step(), behavior: smooth });
+  }));
+  let raf;
+  track.addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(update); }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+}

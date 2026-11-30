@@ -12,8 +12,8 @@ Site statique (HTML + CSS + un peu de JS), sans build, prêt pour **GitHub Pages
 | `index.html` | Accueil : participatif, publics, modules, aperçu du réseau, services, forfait, FAQ, contact |
 | `reseau.html` | Le réseau social universel : constat, solution, trois libertés, webinaire, bénéfices, applications, technique |
 | `cooperative.html` | La coopérative : SCIC, collèges, équipe opérationnelle, rôles, sociétaires, partenaires |
-| `styles.css` | Styles communs (palette lichen / sapin / mousse / pollen, Young Serif + Atkinson Hyperlegible) |
-| `script.js` | Menu mobile et dessin du schéma de liens |
+| `styles.css` | Styles communs (palette citron / jaune / turquoise / menthe / sarcelle, Bricolage Grotesque + Nunito) |
+| `script.js` | Menu mobile, schéma de liens, carrousel des modules |
 | `images/` | Logo (version blanche pour les bannières sombres) et portraits de l'équipe |
 | `.nojekyll` | Sert les fichiers tels quels sur GitHub Pages |
 
@@ -36,8 +36,9 @@ Images [Unsplash](https://unsplash.com) (licence Unsplash), chargées depuis leu
 
 ## Principes de design
 
+- **Pictogrammes** dessinés en SVG dans `index.html` (carrousel des modules) : formes molles, hachures, pointillés, cadres, feuilles et soleils, avec un léger tremblé de trait (filtre `#trait`). Les motifs `#hachures`, `#rayures` et `#points` sont définis une fois en haut de la section.
+- **Couleurs** : citron `#C9E52B`, jaune `#FFD71F`, turquoise `#2EC4AE`, menthe `#A6ECDC`, sarcelle profonde `#0B4A40` (l'« encre »).
+- **Typographie** : Bricolage Grotesque pour les titres, Nunito pour le texte.
 - **Bannière forêt** assombrie, texte et navigation en blanc sur chaque page.
-- **Un seul geste animé** : le schéma de liens de l'accueil, qui se dessine quand il devient visible.
-- **Typographie** : Young Serif pour les titres, Atkinson Hyperlegible (conçue pour la lisibilité) pour le texte.
-- **Structure porteuse de sens** : numérotation réservée à la méthode (vraie séquence), pastilles en anneau reprenant le logo pour les modules.
+- **Carrousel** des modules : défilement natif (doigt, molette, clavier) et boutons précédent / suivant.
 - Accessibilité : focus visible, `prefers-reduced-motion` respecté, contrastes AA, responsive jusqu'à 320px.

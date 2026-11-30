@@ -1,14 +1,17 @@
 /* Reconnexion — palette lichen / sapin / pollen
    Échelle typographique en quarte juste (×1.333) depuis 18px */
 :root {
-  --lichen: #F4F6E6;
-  --sapin: #14382A;
-  --mousse: #557F33;
-  --pollen: #F4D03F;
-  --pollen-pale: #FBF0B5;
-  --encre: #16261C;
-  --encre-douce: #45574A;
-  --trait: rgba(20, 56, 42, .18);
+  --lichen: #F6F9EA;
+  --sapin: #0B4A40;
+  --mousse: #0E7A6A;
+  --pollen: #FFD71F;
+  --pollen-pale: #FFF2AE;
+  --encre: #12302A;
+  --encre-douce: #46605A;
+  --trait: rgba(11, 74, 64, .18);
+  --citron: #C9E52B;
+  --turquoise: #2EC4AE;
+  --menthe: #A6ECDC;
 
   --s-0: 1rem;
   --s-1: 1.333rem;
@@ -17,8 +20,8 @@
   --s-4: 3.157rem;
   --s-5: 4.209rem;
 
-  --display: "Young Serif", Georgia, serif;
-  --text: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --display: "Bricolage Grotesque", system-ui, sans-serif;
+  --text: "Nunito", system-ui, sans-serif;
   --gutter: clamp(16px, 4vw, 48px);
   --section: clamp(80px, 11vw, 144px);
 }
@@ -68,7 +71,7 @@ a { color: inherit; text-underline-offset: .2em; }
 /* Bannière forêt */
 .banner { position: relative; isolation: isolate; color: #fff; background: var(--sapin); }
 .banner__bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
-.banner::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(8, 24, 16, .78) 0%, rgba(10, 30, 20, .62) 45%, rgba(10, 30, 20, .82) 100%); }
+.banner::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(4, 30, 26, .80) 0%, rgba(5, 36, 31, .60) 45%, rgba(4, 30, 26, .84) 100%); }
 .banner__content { padding-block: 168px clamp(72px, 9vw, 120px); }
 .banner h1 { font-size: clamp(2.4rem, 5.4vw, var(--s-5)); line-height: 1.04; letter-spacing: -.015em; max-width: 15ch; margin-bottom: .45em; }
 .banner p { max-width: 40rem; color: rgba(255, 255, 255, .92); }
@@ -115,7 +118,7 @@ a { color: inherit; text-underline-offset: .2em; }
 .web { position: relative; aspect-ratio: 1; width: 100%; max-width: 540px; justify-self: center; }
 .web__threads { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .web__threads path { fill: none; stroke: var(--mousse); stroke-width: .7; stroke-linecap: round; }
-.web__threads path.pollen { stroke: #D9B21E; stroke-width: .55; }
+.web__threads path.pollen { stroke: #E5B800; stroke-width: .55; }
 .web__threads .dot { fill: var(--pollen); stroke: var(--sapin); stroke-width: .5; }
 .node { position: absolute; border-radius: 50%; object-fit: cover; aspect-ratio: 1; border: 5px solid var(--lichen); box-shadow: 0 0 0 1.5px var(--mousse); }
 .node--a { left: 8%; top: 4%; width: 52%; }
@@ -300,3 +303,34 @@ a { color: inherit; text-underline-offset: .2em; }
 .versus__col--after li::before { content: ""; width: 16px; height: 16px; margin-top: .3em; border-radius: 50%; border: 3px solid var(--pollen); }
 .foot__aside { font-size: .82rem; color: rgba(244, 246, 230, .6); margin-bottom: .8rem; max-width: 28ch; }
 @media (max-width: 860px) { .versus { grid-template-columns: 1fr; } }
+
+/* Identité : titres Bricolage Grotesque, texte Nunito */
+h1, h2, h3, .offer__price strong, .freedoms strong, .faq summary, .steps li::before, .method__steps li::before { font-weight: 700; letter-spacing: -.02em; }
+h1 { font-weight: 800; }
+.banner h1 { letter-spacing: -.01em; font-weight: 750; }
+.trio dt, .gains dt, .roles dt, .college__name, .members h3, .foot h2 { font-weight: 800; }
+
+/* Pictogrammes et carrousel des modules */
+.defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+.modules { --edge: max(var(--gutter), calc((100vw - 1240px) / 2 + var(--gutter))); overflow: hidden; }
+.modules .head { margin-bottom: 2rem; }
+.modules h2 { max-width: 15ch; }
+.carousel__bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
+.carousel__status { font-weight: 700; color: var(--mousse); }
+.carousel__buttons { display: flex; gap: 10px; }
+.carousel__btn { width: 52px; height: 52px; border-radius: 50%; border: 2px solid var(--sapin); background: var(--pollen); color: var(--sapin); display: grid; place-items: center; cursor: pointer; transition: background .15s, opacity .15s; }
+.carousel__btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.carousel__btn:hover:not(:disabled) { background: var(--citron); }
+.carousel__btn:disabled { background: transparent; opacity: .35; cursor: default; }
+.carousel__track { list-style: none; margin: 0; padding: 6px var(--edge) 28px; display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--edge); scrollbar-width: thin; scrollbar-color: var(--mousse) transparent; }
+.carousel__track:focus-visible { outline-offset: -3px; }
+.mcard { flex: 0 0 clamp(270px, 29vw, 360px); scroll-snap-align: start; }
+.mcard__art { aspect-ratio: 1; border-radius: 6px; padding: 8%; margin-bottom: 1.1rem; border: 2px solid var(--sapin); }
+.mcard--menthe .mcard__art { background: #D6F5EC; }
+.mcard--citron .mcard__art { background: #EDF7C2; }
+.mcard--pollen .mcard__art { background: #FFF2AE; }
+.picto { width: 100%; height: 100%; display: block; overflow: visible; }
+.mcard h3 { font-size: var(--s-1); margin-bottom: .35em; }
+.mcard p { color: var(--encre-douce); max-width: 34ch; }
+@media (max-width: 560px) { .mcard { flex-basis: 82%; } }
+.act .trio dt { font-weight: 700; }
