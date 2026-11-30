@@ -57,3 +57,17 @@ if (track) {
   window.addEventListener('resize', update);
   update();
 }
+
+// Apparition de chaque section au défilement (une seule fois)
+const sections = document.querySelectorAll('main > section:not(.banner)');
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const reveal = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-in');
+        reveal.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+  sections.forEach((s) => { s.classList.add('reveal'); reveal.observe(s); });
+}

@@ -41,4 +41,7 @@ Images [Unsplash](https://unsplash.com) (licence Unsplash), chargées depuis leu
 - **Typographie** : Bricolage Grotesque pour les titres, Nunito pour le texte.
 - **Bannière forêt** assombrie, texte et navigation en blanc sur chaque page.
 - **Carrousel** des modules : défilement natif (doigt, molette, clavier) et boutons précédent / suivant.
+- **Dégradés** soleil, pousse, lagon et nuit (`#g-…` en SVG, `--g-…` en CSS) et trame de points en fondu, repris sur les boutons, repères, barres, bannières et bandeau de contact.
+- **Apparition** de chaque section au défilement (fondu et montée, pictos qui se posent), une seule fois, désactivée si l'utilisateur réduit les animations.
+- Les pictogrammes sont générés par un script (formes, motifs) puis figés dans le HTML.
 - Accessibilité : focus visible, `prefers-reduced-motion` respecté, contrastes AA, responsive jusqu'à 320px.
