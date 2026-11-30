@@ -9,7 +9,7 @@ Site statique (HTML + CSS + un peu de JS), sans build, prêt pour **GitHub Pages
 
 | Fichier | Rôle |
 |---|---|
-| `index.html` | Accueil : participatif, publics, modules, aperçu du réseau, services, méthode, FAQ, contact |
+| `index.html` | Accueil : modules (carrousel), une section par client (associations, tiers-lieux, collectivités), aperçu du réseau, services, méthode, FAQ, contact |
 | `reseau.html` | Le réseau social universel : constat, solution, trois libertés, webinaire, bénéfices, applications, technique |
 | `cooperative.html` | La coopérative : SCIC, collèges, équipe opérationnelle, rôles, sociétaires, partenaires |
 | `styles.css` | Styles communs (palette citron / jaune / turquoise / menthe / sarcelle, Bricolage Grotesque + Nunito) |
