@@ -443,13 +443,14 @@ h1 { font-weight: 800; }
 .modules .head { margin-bottom: clamp(28px, 4vw, 44px); }
 
 /* Une section par type de client */
-.client__inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+.client__inner { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
 .client--tiers-lieux .client__art { order: 2; }
+.client--tiers-lieux .client__inner { grid-template-columns: minmax(0, 1fr) auto; }
 .client--associations { background: linear-gradient(160deg, #E3F7EE, #F6F9EA); }
 .client--tiers-lieux { background: linear-gradient(160deg, #F1F8CF, #F6F9EA); }
 .client--collectivites { background: linear-gradient(160deg, #FFF4BF, #F6F9EA); }
-.client__art { aspect-ratio: 1; max-width: 440px; width: 100%; justify-self: center; border: 2px solid var(--sapin); border-radius: 8px; padding: 9%; background: #FBFDF3; }
-.client h2 { font-size: clamp(var(--s-2), 4.6vw, var(--s-4)); margin-bottom: .45em; }
+.client__art { aspect-ratio: 1; width: clamp(270px, 29vw, 360px); justify-self: center; border: 2px solid var(--sapin); border-radius: 6px; padding: 8%; background: #FBFDF3; }
+.client h2 { margin-bottom: .45em; }
 .client .lede { max-width: 36ch; }
 .client__uses { list-style: none; margin: 1.6rem 0 0; padding: 0; display: grid; gap: .7rem; }
 .client__uses li { display: grid; grid-template-columns: 26px 1fr; gap: 12px; font-weight: 600; color: var(--sapin); }
@@ -460,9 +461,9 @@ h1 { font-weight: 800; }
 .client__chips { list-style: none; margin: .6rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .client__chips li { padding: .35em .9em; border: 1.5px solid var(--sapin); border-radius: 999px; background: #FBFDF3; font-size: .9rem; font-weight: 600; color: var(--sapin); }
 @media (max-width: 860px) {
-  .client__inner { grid-template-columns: 1fr; }
+  .client__inner, .client--tiers-lieux .client__inner { grid-template-columns: 1fr; }
   .client--tiers-lieux .client__art { order: 0; }
-  .client__art { max-width: 320px; }
+  .client__art { width: min(100%, 360px); }
 }
 @media (prefers-reduced-motion: no-preference) {
   .js .reveal .client__art { opacity: 0; transform: scale(.9) rotate(-3deg); transition: opacity .6s ease .2s, transform .8s cubic-bezier(.3, 1.4, .5, 1) .2s; }
