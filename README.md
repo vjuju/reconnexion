@@ -36,7 +36,7 @@ Images [Unsplash](https://unsplash.com) (licence Unsplash), chargées depuis leu
 
 ## Principes de design
 
-- **Pictogrammes** dessinés en SVG dans `index.html` (carrousel des modules) : formes molles, hachures, pointillés, cadres, feuilles et soleils, avec un léger tremblé de trait (filtre `#trait`). Les motifs `#hachures`, `#rayures` et `#points` sont définis une fois en haut de la section.
+- **Pictogrammes** dessinés en SVG dans `index.html` (carrousel des modules) : formes molles, trames de points, cadres, feuilles et soleils, avec un léger tremblé de trait (filtres `#trait` et `#trait-fin`). Pas de hachures : les textures sont uniquement des trames de points en fondu (`#points`, `#points-fin`, `#points-clairs` + masque `#fondu`).
 - **Couleurs** : citron `#C9E52B`, jaune `#FFD71F`, turquoise `#2EC4AE`, menthe `#A6ECDC`, sarcelle profonde `#0B4A40` (l'« encre »).
 - **Typographie** : Bricolage Grotesque pour les titres, Nunito pour le texte.
 - **Bannière forêt** assombrie, texte et navigation en blanc sur chaque page.
