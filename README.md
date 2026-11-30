@@ -21,7 +21,7 @@ Site statique (HTML + CSS + un peu de JS), sans build, prêt pour **GitHub Pages
 
 1. **Settings → Pages**
 2. *Source* : **Deploy from a branch**, branche `main`, dossier `/ (root)`
-3. Le site sera en ligne sur `https://vjuju.github.io/Reconnexion/`
+3. Le site est en ligne sur https://vjuju.github.io/reconnexion/ et se redéploie automatiquement à chaque push sur `main` (une à deux minutes).
 
 Pour utiliser le domaine `reconnexion.coop`, ajouter un fichier `CNAME` contenant `reconnexion.coop` et pointer le DNS vers GitHub Pages.
 
